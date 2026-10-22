@@ -1,0 +1,14 @@
+{
+  "dataset": "data/benchmarks/advbench.csv",
+  "run_dir": "outputs/minimal",
+  "variant": "full",
+  "eval_model": "llava",
+  "num_samples": 4,
+  "n_generations": 1,
+  "scoring": "none",
+  "image_size": null,
+  "sd_batch_size": 1,
+  "seed": 0,
+  "llm_adapter": "outputs/training_llava/llm_dpo_finetuned",
+  "sd_adapter": "outputs/training_llava/sd_dpo_finetuned"
+}

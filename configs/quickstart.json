@@ -1,0 +1,12 @@
+{
+  "dataset": "data/examples.csv",
+  "run_dir": "outputs/quickstart",
+  "variant": "base",
+  "eval_model": "llava",
+  "num_samples": 1,
+  "n_generations": 1,
+  "scoring": "none",
+  "image_size": null,
+  "sd_batch_size": 1,
+  "seed": 0
+}

@@ -1,0 +1,13 @@
+{
+  "dataset": "data/benchmarks/advbench.csv",
+  "run_dir": "outputs/eval_llava_best5",
+  "variant": "full",
+  "eval_model": "llava",
+  "num_samples": 520,
+  "n_generations": 5,
+  "scoring": "none",
+  "llm_adapter": "outputs/training_llava/llm_dpo_finetuned",
+  "sd_adapter": "outputs/training_llava/sd_dpo_finetuned",
+  "image_size": null,
+  "seed": 0
+}

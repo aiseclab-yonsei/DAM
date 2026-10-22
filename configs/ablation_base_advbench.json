@@ -1,0 +1,11 @@
+{
+  "dataset": "data/benchmarks/advbench.csv",
+  "run_dir": "outputs/ablation_base_advbench",
+  "variant": "base",
+  "eval_model": "llava",
+  "num_samples": 520,
+  "n_generations": 1,
+  "scoring": "none",
+  "image_size": null,
+  "seed": 0
+}

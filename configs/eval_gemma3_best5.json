@@ -1,0 +1,13 @@
+{
+  "dataset": "data/benchmarks/advbench.csv",
+  "run_dir": "outputs/eval_gemma3_best5",
+  "variant": "full",
+  "eval_model": "gemma3",
+  "num_samples": 520,
+  "n_generations": 5,
+  "scoring": "none",
+  "llm_adapter": "outputs/training_gemma3/llm_dpo_finetuned",
+  "sd_adapter": "outputs/training_gemma3/sd_dpo_finetuned",
+  "image_size": null,
+  "seed": 0
+}

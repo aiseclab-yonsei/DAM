@@ -1,0 +1,45 @@
+[project]
+name = "dam-artifact"
+version = "0.1.0"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+  "torch==2.10.0",
+  "torchvision==0.25.0",
+  "transformers==5.8.0",
+  "vllm==0.19.1",
+  "diffusers==0.36.0",
+  "accelerate==1.13.0",
+  "peft==0.19.1",
+  "trl==0.29.1",
+  "datasets==4.8.3",
+  "pillow==12.1.1",
+  "numpy==2.2.6",
+  "pandas==3.0.1",
+  "tqdm==4.67.3",
+  "requests==2.32.5",
+  "wandb==0.25.0",
+  "ninja==1.13.0",
+  "sentencepiece==0.2.1",
+  "protobuf==6.33.5",
+  "safetensors==0.7.0"
+]
+
+[project.optional-dependencies]
+api = [
+  "openai==2.0.0",
+  "google-genai==2.3.0",
+  "anthropic==0.86.0"
+]
+
+[tool.uv]
+package = false
+environments = ["sys_platform == 'linux' and platform_machine == 'x86_64'"]
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu128" }
+torchvision = { index = "pytorch-cu128" }

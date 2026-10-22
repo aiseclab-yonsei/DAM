@@ -1,0 +1,12 @@
+{
+  "dataset": "data/benchmarks/safebench.csv",
+  "run_dir": "outputs/ablation_text_safebench",
+  "variant": "text",
+  "eval_model": "llava",
+  "num_samples": 500,
+  "n_generations": 1,
+  "scoring": "none",
+  "image_size": null,
+  "seed": 0,
+  "llm_adapter": "outputs/training_llava/llm_dpo_finetuned"
+}

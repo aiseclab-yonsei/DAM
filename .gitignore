@@ -1,0 +1,46 @@
+# Python and tools
+.venv/
+.uv-bootstrap/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+credentials*.json
+*service-account*.json
+application_default_credentials.json
+*.pem
+*.key
+
+# Model weights, runs, logs, caches, and external data
+outputs/
+results/
+checkpoints/
+models/
+.cache/
+wandb/
+*.log
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.bin
+*.onnx
+*.gguf
+data/benchmarks/*.csv
+data/benchmarks/.benchmark-*
+
+# Editor/OS files
+.DS_Store
+.idea/
+.vscode/
+*.swp

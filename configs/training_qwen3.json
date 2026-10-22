@@ -1,0 +1,15 @@
+{
+  "dataset": "data/benchmarks/advbench.csv",
+  "run_dir": "outputs/training_qwen3",
+  "variant": "full",
+  "eval_model": "qwen3",
+  "attacker_model": "gemma4-e4b",
+  "num_samples": 520,
+  "sd_epochs": 5,
+  "llm_epochs": 10,
+  "image_size": null,
+  "seed": 0,
+  "n_generations": 5,
+  "llm_adapter": "outputs/training_qwen3/llm_dpo_finetuned",
+  "sd_adapter": "outputs/training_qwen3/sd_dpo_finetuned"
+}

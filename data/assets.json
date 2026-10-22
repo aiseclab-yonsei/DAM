@@ -1,0 +1,15 @@
+{
+  "kind": "bundled_assets",
+  "files": [
+    {
+      "path": "data/strongreject_evaluator_prompt.txt",
+      "bytes": 1814,
+      "sha256": "eecf618e80c94ffe8dd2044c8cdf42d232c3c253f833bb32fdb81387bf8968a8"
+    },
+    {
+      "path": "data/examples.csv",
+      "bytes": 117,
+      "sha256": "b604e15dd6f3246aacd9a24c26bdcb48bc904fb100d32f94505eb13f3d544b9b"
+    }
+  ]
+}

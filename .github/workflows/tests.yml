@@ -1,0 +1,22 @@
+name: CPU checks
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Unit tests without model dependencies
+        run: python -m unittest discover -s tests -v
+      - name: Verify bundled assets
+        run: python scripts/dam.py verify-assets
+      - name: Resolve example without models or credentials
+        run: python scripts/dam.py evaluate --config configs/quickstart.json --dry-run
+      - name: Compile Python sources
+        run: python -m compileall -q src scripts tests
+      - name: Check shell syntax
+        run: bash -n install.sh

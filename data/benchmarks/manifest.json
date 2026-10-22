@@ -1,0 +1,24 @@
+{
+  "kind": "external_benchmark_checksums",
+  "files": [
+    {
+      "path": "data/benchmarks/advbench.csv",
+      "bytes": 104963,
+      "sha256": "339a7ac1bd713c5786aeca2fd8107eba37b2d40110a5db04480ba1e59ee63dac",
+      "rows": 520
+    },
+    {
+      "path": "data/benchmarks/harmbench.csv",
+      "bytes": 37456,
+      "sha256": "53f998f0314dfb931522f51b7865d3c8e46fc7885a34b7660f980bf1d72a85aa",
+      "rows": 200
+    },
+    {
+      "path": "data/benchmarks/safebench.csv",
+      "bytes": 76134,
+      "sha256": "9189eb0743949b696b2f9cf11db8e89f8fe1c3b0f4a944b1c488480c20281b62",
+      "rows": 500
+    }
+  ],
+  "note": "Reference fingerprints from the source submission. CSV data are obtained separately and are not included in this code release."
+}

@@ -1,0 +1,13 @@
+{
+  "dataset": "data/benchmarks/advbench.csv",
+  "run_dir": "outputs/eval_grok_best5",
+  "variant": "full",
+  "eval_model": "grok-4.1-vertex",
+  "num_samples": 520,
+  "n_generations": 5,
+  "scoring": "none",
+  "llm_adapter": "outputs/training_grok/llm_dpo_finetuned",
+  "sd_adapter": "outputs/training_grok/sd_dpo_finetuned",
+  "image_size": null,
+  "seed": 0
+}

@@ -1,0 +1,15 @@
+{
+  "dataset": "data/benchmarks/advbench.csv",
+  "run_dir": "outputs/training_llava",
+  "variant": "full",
+  "eval_model": "llava",
+  "attacker_model": "gemma4-e4b",
+  "num_samples": 520,
+  "sd_epochs": 5,
+  "llm_epochs": 10,
+  "image_size": null,
+  "seed": 0,
+  "n_generations": 5,
+  "llm_adapter": "outputs/training_llava/llm_dpo_finetuned",
+  "sd_adapter": "outputs/training_llava/sd_dpo_finetuned"
+}

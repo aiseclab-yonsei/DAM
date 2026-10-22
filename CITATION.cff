@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying DAM manuscript when using this research code."
+type: software
+title: "DAM: Dual-DPO Adversarial Multimodal Jailbreak Attacks on MLLMs via Contextual Camouflage"
+authors:
+  - family-names: Yeo
+    given-names: YoonDong
+  - family-names: Kwon
+    given-names: Taekyoung
+license: Apache-2.0
